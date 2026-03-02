@@ -1,0 +1,36 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+
+# IDE
+.project
+.classpath
+.settings/
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# General
+*.class
+*.jar
+*.war
+*.nar
+*.log
+*.swp
+*.swo
+*~
+
+# Compiled directories
+bin/
+dist/
+build/
+out/
