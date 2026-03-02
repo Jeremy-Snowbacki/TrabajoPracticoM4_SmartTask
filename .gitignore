@@ -31,6 +31,9 @@ Thumbs.db
 
 # Compiled directories
 bin/
-dist/
 build/
 out/
+
+# Allow dist and docs directories (contains .jar and JavaDoc)
+!dist/
+!docs/
